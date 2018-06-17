@@ -54,9 +54,9 @@ run_test() {
     test "X$f" = "X$samp" || \
         die $'results for "--confirm dog" differ\n'"$samp became $f"
 
-    samp='brrxsbesatfj'
+    samp='brrxsbesatfj uvflfqdrjepf'
     f=`$gpw --confirm pet who | \
-        awk '/TEST ONLY TAG/{print $4}'`
+        awk '/TEST ONLY TAG/{print $4 " " $5}'`
     test "X$f" = "X$samp" || \
         die $'results for "--confirm pet" differ\n'"$samp became $f"
 

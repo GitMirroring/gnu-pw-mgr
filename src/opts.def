@@ -504,7 +504,7 @@ flag            = {
     value       = C;
     arg-type    = string;
     no-preset;
-    descrip     = 'print confirmation question answer';
+    descrip     = 'confirmation question answers (see man page)';
     doc = <<- _EOF_
 	Some web sites use "confirmation questions" that, supposedly, only
 	you know the answer to.  Unfortunately, these are often times
@@ -522,7 +522,12 @@ flag            = {
 	consistent answer to these inscrutable questions.
 
 	You will need to update your confirmation question answers when
-	you update your password seed.
+	you update your password seed. However, since that can be highly
+        inconvenient also, this option will print *TWO* results. The first
+        will be dependent on the current password hash, the second will
+        depend *only* on the confirmation question and password id.
+        Consequently, the second one will be stable going forward.
+        The first answer is now deprecated.
 	_EOF_;
 };
 
